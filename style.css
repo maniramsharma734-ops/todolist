@@ -1,0 +1,40 @@
+body {
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+}
+div {
+    margin: 20px;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+div h1 {
+    margin-left: 10px;
+    color: #26364a;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+.task-entry {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start;
+    font-size: 30px;
+
+}
+.task-entry input,
+.task-entry button {
+    display: block;
+    height: 30px;
+}
+.task-entry input[type="text"] {
+    border: 1px solid #b8c2cc;
+    border-radius: 5px;
+}
+
+.task-entry input[type="text"]:focus {
+    outline: 2px solid #9bbce0;
+}
